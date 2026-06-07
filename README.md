@@ -3,6 +3,8 @@
 Dashboard desenvolvido no Power BI para análise de falhas e 
 indicadores de manutenção industrial.
 
+![Dashboard Preview](dashboard_preview.png)
+
 ## 📊 Sobre o Projeto
 Análise de 10.000 registros de equipamentos industriais com foco 
 em identificar padrões de falha e oportunidades de melhoria 
